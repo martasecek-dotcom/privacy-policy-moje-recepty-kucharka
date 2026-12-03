@@ -109,7 +109,7 @@
 
 <!-- ============================ ČESKY ============================ -->
 <div lang="cs">
-  <p class="muted">Platné od 28. 11. 2026 (aktualizováno: věk uživatele, reklamy v USA)</p>
+  <p class="muted">Platné od 3. 12. 2026 (aktualizováno: ověření pravosti aplikace)</p>
   <nav class="toc">
     <a href="#soukromi">Ochrana soukromí</a>
     <a href="#smazani">Smazání dat</a>
@@ -141,6 +141,7 @@
       <tr><td>Nahlášení receptu (kdo nahlásil, důvod, poznámka, nahlášený recept), blokování a žádost o odblokování</td><td>Moderování nevhodného obsahu a ochrana autorských práv</td><td>Server</td></tr>
       <tr><td>Statistiky používání (např. spuštění aplikace, zahájení vaření, vytvoření zálohy), model zařízení, verze systému, identifikátor instalace aplikace</td><td>Zlepšování aplikace (Google Analytics for Firebase) – bez receptů, jmen, přezdívek, e-mailů a bez reklamního ID</td><td>Google – jen s vaším souhlasem</td></tr>
       <tr><td>Hlášení o pádech aplikace (technický popis chyby, model zařízení, verze systému a aplikace)</td><td>Oprava chyb (Firebase Crashlytics)</td><td>Google – jen s vaším souhlasem</td></tr>
+      <tr><td>Údaje o aplikaci (název balíčku, verze, podpisový certifikát), stav licence z Google Play a ověřovací údaje zařízení vytvořené službami Google Play</td><td>Ověření, že požadavky na server posílá pravá, neupravená aplikace z Google Play – ochrana proti zneužití (Firebase App Check, Google Play Integrity). Nepoužívá se ke sledování uživatelů, pro reklamy ani statistiky</td><td>Google</td></tr>
       <tr><td>Reklamní identifikátor, IP adresa, údaje o zařízení a o zobrazení reklamy</td><td>Zobrazení občasné celoobrazovkové reklamy (Google AdMob)</td><td>Google</td></tr>
       <tr><td>Věkové rozmezí od Google Play (např. „18+“ nebo „13–15“), jen pokud ho Google Play sdílí</td><td>Omezení katalogu, přátel a sdílení pro uživatele mladší 18 let (viz Věk uživatele)</td><td>Ve vašem zařízení, jen do zavření aplikace</td></tr>
     </table>
@@ -160,11 +161,11 @@
     <ul>
       <li><strong>Plnění smlouvy</strong> – sdílení, katalog, přezdívka a přátelé, pokud tyto funkce používáte.</li>
       <li><strong>Souhlas</strong> – statistiky používání, hlášení o pádech a personalizované reklamy (v EU/EHP).</li>
-      <li><strong>Oprávněný zájem</strong> – nepersonalizované reklamy pro financování aplikace, moderování obsahu, ochrana autorských práv a ochrana proti zneužití.</li>
+      <li><strong>Oprávněný zájem</strong> – nepersonalizované reklamy pro financování aplikace, moderování obsahu, ochrana autorských práv a ochrana proti zneužití (včetně ověření pravosti aplikace).</li>
     </ul>
 
     <h3>Kdo údaje zpracovává</h3>
-    <p>Údaje na serveru ukládáme ve službách Google Firebase (Authentication, Cloud Firestore, Analytics, Crashlytics); reklamy zajišťuje Google AdMob; věkové rozmezí poskytuje Google Play; rozpoznávání textu a překlad zajišťuje Google ML Kit přímo v telefonu. Google může údaje zpracovávat i mimo EU, a to na základě standardních smluvních doložek EU. Více v <a href="https://policies.google.com/privacy" rel="noopener">zásadách ochrany soukromí Googlu</a> a na stránce <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Jak Google používá data z aplikací partnerů</a>. Vaše údaje neprodáváme.</p>
+    <p>Údaje na serveru ukládáme ve službách Google Firebase (Authentication, Cloud Firestore, Analytics, Crashlytics, App Check); reklamy zajišťuje Google AdMob; věkové rozmezí poskytuje Google Play; pravost aplikace ověřuje Google Play (Play Integrity); rozpoznávání textu a překlad zajišťuje Google ML Kit přímo v telefonu. Google může údaje zpracovávat i mimo EU, a to na základě standardních smluvních doložek EU. Více v <a href="https://policies.google.com/privacy" rel="noopener">zásadách ochrany soukromí Googlu</a> a na stránce <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Jak Google používá data z aplikací partnerů</a>. Vaše údaje neprodáváme.</p>
 
     <h3>Jak dlouho údaje uchováváme</h3>
     <ul>
@@ -173,6 +174,7 @@
       <li>Recept poslaný příteli do převzetí nebo odmítnutí.</li>
       <li>Nahlášení a záznamy o blokování po dobu nutnou k vyřízení a ochraně ostatních uživatelů.</li>
       <li>Statistiky a hlášení o pádech po dobu nastavenou ve službách Google Firebase.</li>
+      <li>Ověřovací údaje Play Integrity – Google je maže po pevně stanovené době; my je neukládáme.</li>
       <li>Údaje v zařízení, dokud aplikaci neodinstalujete nebo nesmažete její data.</li>
     </ul>
 
@@ -208,7 +210,7 @@
 
 <!-- ============================ ENGLISH ============================ -->
 <div lang="en">
-  <p class="muted">Effective from 28 November 2026 (updated: user age, ads in the USA)</p>
+  <p class="muted">Effective from 3 December 2026 (updated: app integrity check)</p>
   <nav class="toc">
     <a href="#privacy">Privacy</a>
     <a href="#delete">Data deletion</a>
@@ -240,6 +242,7 @@
       <tr><td>Recipe reports (who reported, reason, note, the reported recipe), blocking and unblock requests</td><td>Moderating inappropriate content and protecting copyright</td><td>Server</td></tr>
       <tr><td>Usage statistics (e.g. app launches, starting cooking mode, creating a backup), device model, OS version, app instance ID</td><td>Improving the app (Google Analytics for Firebase) – no recipes, names, nicknames, e-mails and no advertising ID</td><td>Google – only with your consent</td></tr>
       <tr><td>Crash reports (technical description of the error, device model, OS and app version)</td><td>Fixing bugs (Firebase Crashlytics)</td><td>Google – only with your consent</td></tr>
+      <tr><td>App information (package name, version, signing certificate), Google Play licence status and device attestation data generated by Google Play services</td><td>Verifying that requests to the server come from the genuine, unmodified app from Google Play – abuse prevention (Firebase App Check, Google Play Integrity). Not used to track users, for ads or for statistics</td><td>Google</td></tr>
       <tr><td>Advertising ID, IP address, device data and ad display data</td><td>Showing an occasional full-screen ad (Google AdMob)</td><td>Google</td></tr>
       <tr><td>Age range from Google Play (e.g. “18+” or “13–15”), only if Google Play shares it</td><td>Restricting the catalogue, friends and sharing for users under 18 (see User age)</td><td>On your device, only until the app is closed</td></tr>
     </table>
@@ -259,11 +262,11 @@
     <ul>
       <li><strong>Performance of a contract</strong> – sharing, the catalogue, nicknames and friends, if you use these features.</li>
       <li><strong>Consent</strong> – usage statistics, crash reports and personalised ads (in the EU/EEA).</li>
-      <li><strong>Legitimate interest</strong> – non-personalised ads to fund the app, content moderation, copyright protection and abuse prevention.</li>
+      <li><strong>Legitimate interest</strong> – non-personalised ads to fund the app, content moderation, copyright protection and abuse prevention (including the app integrity check).</li>
     </ul>
 
     <h3>Who processes the data</h3>
-    <p>Server data is stored with Google Firebase (Authentication, Cloud Firestore, Analytics, Crashlytics); ads are provided by Google AdMob; the age range is provided by Google Play; text recognition and translation are provided by Google ML Kit directly on your phone. Google may process data outside the EU on the basis of the EU Standard Contractual Clauses. See the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a>. We do not sell your data.</p>
+    <p>Server data is stored with Google Firebase (Authentication, Cloud Firestore, Analytics, Crashlytics, App Check); ads are provided by Google AdMob; the age range is provided by Google Play; app integrity is verified by Google Play (Play Integrity); text recognition and translation are provided by Google ML Kit directly on your phone. Google may process data outside the EU on the basis of the EU Standard Contractual Clauses. See the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a>. We do not sell your data.</p>
 
     <h3>How long we keep data</h3>
     <ul>
@@ -272,6 +275,7 @@
       <li>A recipe sent to a friend – until it is accepted or declined.</li>
       <li>Reports and blocking records – as long as needed to handle them and protect other users.</li>
       <li>Statistics and crash reports – for the period set in Google Firebase.</li>
+      <li>Play Integrity attestation data – deleted by Google after a fixed retention period; we do not store it.</li>
       <li>Data on your device – until you uninstall the app or clear its data.</li>
     </ul>
 
